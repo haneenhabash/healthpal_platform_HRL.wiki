@@ -1,3 +1,6 @@
+
+<img width="531" height="655" alt="image" src="https://github.com/user-attachments/assets/6edcb13a-ec65-449d-b1dc-46f2ef3377f6" />
+
 The HealthPal project follows a layered and well-organized backend structure that separates responsibilities and improves maintainability and scalability.
 
 src
