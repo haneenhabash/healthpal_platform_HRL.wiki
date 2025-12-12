@@ -1,5 +1,5 @@
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/5476c38d-d235-443c-8aec-f83bb8b9aa71" />
+<img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/5476c38d-d235-443c-8aec-f83bb8b9aa71" />
 
 
 HealthPal is a backend RESTful API platform designed to manage healthcare, humanitarian, and community-based services through well-organized APIs.
