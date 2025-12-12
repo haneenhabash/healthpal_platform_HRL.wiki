@@ -87,6 +87,22 @@ The platform supports multiple user roles with role-based access control:
 
 Each role interacts with the system through secured and well-defined APIs.
 
+### NGO Management Design Decision
+
+In HealthPal, NGOs are modeled as independent organizational entities rather than user roles.
+
+NGOs do not authenticate directly into the system. Instead:
+- NGOs are registered and managed through verified Donor accounts.
+- Each NGO profile is linked to a single donor.
+- NGO verification and approval are handled exclusively by Admin users.
+
+This design ensures:
+- Clear separation between individuals (Users) and organizations (NGOs)
+- Better security and access control
+- Simplified role management
+- Compliance with real-world NGO verification workflows
+
+
 ---
 
 ##  Main System Modules
