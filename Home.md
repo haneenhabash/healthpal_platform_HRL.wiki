@@ -11,7 +11,7 @@ HealthPal focuses on providing medical support in challenging environments by co
 
 ---
 
-## 🎯 Project Vision & Alignment with Course Requirements
+## Project Vision & Alignment with Course Requirements
 
 HealthPal fully satisfies the course requirements by:
 - Implementing a complete **RESTful API backend**
@@ -26,7 +26,7 @@ In addition to the mandatory requirements, HealthPal extends the project scope w
 
 ---
 
-## 🩺 Core Healthcare & Humanitarian Features
+##  Core Healthcare & Humanitarian Features
 
 The platform covers the following core domains:
 
@@ -57,7 +57,7 @@ The platform covers the following core domains:
 
 ---
 
-## 🌍 Public Health & Environmental Awareness
+##  Public Health & Environmental Awareness
 
 - Environmental health alerts (air quality, weather-related risks)
 - Public health warnings and outbreak notifications
@@ -66,7 +66,7 @@ The platform covers the following core domains:
 
 ---
 
-## 🧠 Mental Health & Trauma Support
+##  Mental Health & Trauma Support
 
 - Trauma and mental health support services
 - AI-powered mental health and therapy chatbot
@@ -75,7 +75,7 @@ The platform covers the following core domains:
 
 ---
 
-## 👥 System Users
+##  System Users
 
 The platform supports multiple user roles with role-based access control:
 
@@ -89,7 +89,7 @@ Each role interacts with the system through secured and well-defined APIs.
 
 ---
 
-## 📦 Main System Modules
+##  Main System Modules
 
 - Authentication & Authorization  
 - User & Profile Management  
