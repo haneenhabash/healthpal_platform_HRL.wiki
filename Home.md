@@ -4,7 +4,7 @@ The system focuses on medical consultations, treatment cases, donations, NGOs, v
 All functionalities are exposed as REST APIs and consumed through Swagger, Postman, or any frontend application.
 
 
-Project Objectives
+# Project Objectives
 - Manage medical consultations between patients and doctors
 - Handle treatment cases and medical follow-ups
 - Support monetary and item-based donations
@@ -14,15 +14,14 @@ Project Objectives
 - Maintain secure and scalable backend architecture
 
 
-👥 System Users
+# 👥 System Users
 - Patients
 - Doctors
 - Admins
 - Donors
 - NGOs
-- Volunteers
 
- 📦 Main System Modules
+#  📦 Main System Modules
 - Authentication & Authorization
 - User & Profile Management
 - Doctors & Patients
