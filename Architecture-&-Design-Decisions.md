@@ -1,12 +1,12 @@
-Architecture & Design Decisions
-1.Architecture Overview
+
+# Architecture Overview
 
 HealthPal is built using a modular monolithic layered architecture that internally follows the MVC pattern.
 
 The system is implemented as a single backend application (monolithic), but it is logically divided into clear layers. Inside the application layer, the MVC design pattern is applied to organize the code structure.
 This architectural choice keeps the system simple while ensuring scalability, maintainability, and clear separation of responsibilities.
 
-2.Layered Architecture
+# Layered Architecture
 
 The HealthPal system is organized into three main layers, each with a specific role.
 
@@ -21,7 +21,7 @@ The data layer is responsible for data persistence. It consists of the MySQL dat
 
 Separating the system into these layers improves readability, maintainability, and long-term scalability.
 
-3.MVC Pattern in HealthPal
+# MVC Pattern in HealthPal
 
 Within the application layer, HealthPal applies the MVC pattern adapted for REST APIs.
 
@@ -33,7 +33,7 @@ Routes define RESTful API endpoints and map incoming HTTP requests to the approp
 
 In this API-based system, the view layer is represented by structured JSON responses instead of server-rendered HTML pages.
 
-4.Standard Request Flow
+# Standard Request Flow
 
 All requests in HealthPal follow a consistent and predictable flow:
 
@@ -41,7 +41,7 @@ Route → Middleware → Controller → Model → Database → JSON Response
 
 This flow ensures centralized authentication, authorization, and validation, while keeping responsibilities clearly separated.
 
-5.Why This Architecture Fits HealthPal
+# Why This Architecture Fits HealthPal
 
 Clear Separation of Concerns
 HealthPal includes multiple modules such as consultations, donations, workshops, environmental alerts, medical items, NGOs, volunteers, and trauma support. Each responsibility is isolated within its appropriate layer, making the system easier to maintain, debug, and extend.
@@ -52,7 +52,7 @@ All system modules share one MySQL database. A layered monolithic MVC architectu
 Easy Feature Expansion
 New features can be added by introducing a new model, controller, and route without modifying existing modules. This reduces the risk of breaking current functionality and supports continuous system growth.
 
-Architectural Strengths
+# Architectural Strengths
 
 The architecture provides a modular, feature-based structure that keeps the system organized.
 Security and validation are centralized using middlewares.
